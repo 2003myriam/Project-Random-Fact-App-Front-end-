@@ -49,3 +49,7 @@
 .card:hover .card-label {
   color: #3b4cca;
 }
+.card-link {
+  text-decoration: none;
+  color: inherit;
+}
